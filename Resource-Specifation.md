@@ -75,11 +75,10 @@ Weight of pinion=0.125kg
 |09|Rack|01|303*10^-3|25*10^-3|20*10^-3|0.151*10^-3|   |    |
 
 
-|Total|Volume(m^3)|Weight(kg)|MJ/M^2|MJ/kg|MJ|
-|---|---|---|---|---|---|
-|Total|2.301*10^-3|2.829*10^-3|   |   |   |
-|Unit Embodied energy|    |   |2.301*10^-3|2.829*10^-3|
-|Total Embodied energy|   |    |   |   |31.36|
+|Total|Volume(m^3)|Weight(kg)|MJ/kg|MJ|
+|---|---|---|---|---|
+|Total|2.301*10^-3|2.829|      |   |
+|Total Embodied energy|   |    |102.79|290.81|
 
 
 
