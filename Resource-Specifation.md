@@ -75,7 +75,7 @@ Weight of pinion=0.125kg
 |09|Rack|01|303*10^-3|25*10^-3|20*10^-3|0.151*10^-3|   |    |
 
 
-|Total|Volume(m^3)|Weight(kg)|MJ/M^2|ML/kg|MJ|
+|Total|Volume(m^3)|Weight(kg)|MJ/M^2|MJ/kg|MJ|
 |---|---|---|---|---|---|
 |Total|2.301*10^-3|2.829*10^-3|   |   |   |
 |Unit Embodied energy|    |   |2.301*10^-3|2.829*10^-3|
@@ -90,4 +90,5 @@ Weight of pinion=0.125kg
 ![WhatsApp Image 2023-12-01 at 13 38 04_c3833601](https://github.com/H-DIV-2023-2024-ODD/H14/assets/145766074/798ee0cc-4238-40e2-9608-0b548c39d4c0)
 
 # Top view:
-![WhatsApp Image 2023-12-01 at 13 38 04_c3833601](https://github.com/H-DIV-2023-2024-ODD/H14/assets/145766074/cddd8df4-8e37-4893-8112-1a5827537eb2)
+![WhatsApp Image 2023-12-01 at 13 38 05_d4b530c6](https://github.com/H-DIV-2023-2024-ODD/H14/assets/145766074/6bf5fa3d-c057-495c-b834-ddd53876b40d)
+
