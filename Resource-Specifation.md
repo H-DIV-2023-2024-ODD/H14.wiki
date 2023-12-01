@@ -1,60 +1,60 @@
 # Emoboided energy calculation
 
 ## 1.Base plate:
- Length-400*10^-3m
- Breadth-350*10^-3m
- Thickness-4*10^-3m
- volume-0.56*10^-3m^3
+ Length-400x10^-3m
+ Breadth-350x10^-3m
+ Thickness-4x10^-3m
+ volume-0.56x10^-3m^3
 
 ## 2.Side plate(2):
- Length=400*10^-3m
- Breadth-70*10^-3m
- Thickness-4*10^-3m
- Volume-0.112*10-3m^3
+ Length=400x10^-3m
+ Breadth-70x10^-3m
+ Thickness-4x10^-3m
+ Volume-0.112x10-3m^3
 
 ## 3.Back plate:
- Length-350*10^-3m
- Breadth-70*10^-3m
- Thickness-4*10^-3m
- Volume-0.098*10^-3m^3
+ Length-350x10^-3m
+ Breadth-70x10^-3m
+ Thickness-4x10^-3m
+ Volume-0.098x10^-3m^3
 
 ## 4.Front plate:
- Length-350*10^-3m
- Breadth-70*10^-3m
- Thickness-4*10^-3m
- Volume-0.098*10^-3m^3
+ Length-350x10^-3m
+ Breadth-70x10^-3m
+ Thickness-4x10^-3m
+ Volume-0.098x10^-3m^3
 
 ## 5.Stand (for servo motor)(2):
- Length-30*10^-3m
- Breadth-13*10^-3m
- Height-13*10^-3m
- Volume-0.027*10^-3m^3
+ Length-30x10^-3m
+ Breadth-13x10^-3m
+ Height-13x10^-3m
+ Volume-0.027x10^-3m^3
 
 ## 6.Stand (for DC Motor)(2):
- Lenght-70*10^-3m
- Breadth-70*10^-3m
- Height-70*10^-3m
- Volume-0.025*10^-3m^3
+ Lenght-70x10^-3m
+ Breadth-70x10^-3m
+ Height-70x10^-3m
+ Volume-0.025x10^-3m^3
 
 ## 7.Wheels(2):
- Radius-45*10^-3m
- Thickness-4*10^-3m
- Volume-0.025*10^-3m^3
+ Radius-45x10^-3m
+ Thickness-4x10^-3m
+ Volume-0.025x10^-3m^3
 
 ## 8.Stand(4):
- Radius-45*10^-3m
- Thickness-100*10^-3m
- Volume-0.070*10^-3m^3
+ Radius-45x10^-3m
+ Thickness-100x10^-3m
+ Volume-0.070x10^-3m^3
 
 ## 9.Rack:
- Lenght-303*10^-3m
- Breadth-25*10^-3m
- Thickness-20*10^-3m
- Volume-0.151*10^-3m^3
+ Lenght-303x10^-3m
+ Breadth-25x10^-3m
+ Thickness-20x10^-3m
+ Volume-0.151x10^-3m^3
 
 T=F*r
-T=r*weight
-T=0.03*0.045
+T=r x weight
+T=0.03x0.045
 T=0.0132 Nm
 T=2 N cm 
 so,the motor used should be 150rpm
