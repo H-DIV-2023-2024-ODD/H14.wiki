@@ -1,57 +1,6 @@
 # Emoboided energy calculation
 
-## 1.Base plate:
- Length-400x10^-3m
- Breadth-350x10^-3m
- Thickness-4x10^-3m
- volume-0.56x10^-3m^3
-
-## 2.Side plate(2):
- Length=400x10^-3m
- Breadth-70x10^-3m
- Thickness-4x10^-3m
- Volume-0.112x10-3m^3
-
-## 3.Back plate:
- Length-350x10^-3m
- Breadth-70x10^-3m
- Thickness-4x10^-3m
- Volume-0.098x10^-3m^3
-
-## 4.Front plate:
- Length-350x10^-3m
- Breadth-70x10^-3m
- Thickness-4x10^-3m
- Volume-0.098x10^-3m^3
-
-## 5.Stand (for servo motor)(2):
- Length-30x10^-3m
- Breadth-13x10^-3m
- Height-13x10^-3m
- Volume-0.027x10^-3m^3
-
-## 6.Stand (for DC Motor)(2):
- Lenght-70x10^-3m
- Breadth-70x10^-3m
- Height-70x10^-3m
- Volume-0.025x10^-3m^3
-
-## 7.Wheels(2):
- Radius-45x10^-3m
- Thickness-4x10^-3m
- Volume-0.025x10^-3m^3
-
-## 8.Stand(4):
- Radius-45x10^-3m
- Thickness-100x10^-3m
- Volume-0.070x10^-3m^3
-
-## 9.Rack:
- Lenght-303x10^-3m
- Breadth-25x10^-3m
- Thickness-20x10^-3m
- Volume-0.151x10^-3m^3
-
+## Torque calculation:
 T=F*r
 T=r x weight
 T=0.03x0.045
