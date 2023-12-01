@@ -39,3 +39,29 @@ Weight of pinion=0.125kg
 
 # Top view:
 ![WhatsApp Image 2023-12-01 at 13 38 05_d4b530c6](https://github.com/H-DIV-2023-2024-ODD/H14/assets/145766074/6bf5fa3d-c057-495c-b834-ddd53876b40d)
+
+
+
+Adapter selection
+
+FOS(Feature of safety)=1.2
+|Component|Quantity|Voltage|Current|
+|----|----|----|----|
+|Arudino Mega 2560|1|12V|320mA|
+|DC motor-150rpm|2|12V|300mA|
+|Servo motor-10rpm|2|7V|500mA|
+
+## Total current
+=320+300+300+500+500=1920mA
+=1.92A
+## Total current with FOS
+=1.92*1.2
+=2.304A
+
+
+## Power=V*I
+=12*2.304
+=27.64W
+
+
+Therefore we should use 12V,2.5A 1 Adaptor
